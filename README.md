@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/signature.gif" alt="@ramitannn, handwritten" width="100%">
+  <img src="assets/signature.gif" alt="@ramitannn, handwritten" width="600">
 </p>
 
 ### $ whoami
