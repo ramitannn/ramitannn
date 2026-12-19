@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/signature.gif" alt="@ramitannn, handwritten" width="100%">
+</p>
+
 ### $ whoami
 
 Hello, I am Ralph!
@@ -61,10 +65,6 @@ I am a BS Computer Science student at MSU-IIT. I write C and C++ as a hobby, and
 [![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)](https://www.blender.org)
 [![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge)](https://www.microsoft.com/windows)
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.kernel.org)
-
-<p align="center">
-  <img src="assets/signature.gif" alt="@ramitannn, handwritten" width="100%">
-</p>
 
 #### Find me
 
